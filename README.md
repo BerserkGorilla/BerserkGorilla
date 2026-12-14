@@ -2,8 +2,6 @@
 
 My name is Fernando I am a crystallographer. Apart from that, I am undergoing a Phd degree in chemsitry at the University of Regensburg. I majored and did my masters in physics at the Federal University of Minas Gerais.  
 
--  I’m currently learning about data science, focused on machine learning.
-
 
 -  You can reach me on [LinkedIn]
 
